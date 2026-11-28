@@ -59,4 +59,4 @@ jobs:
                     ${EC2_USER}@${EC2_HOST} \
                     "cd /var/www/todo-api &&
                      npm ci --omit=dev &&
-                     pm2 startOrReload ecosystem.config.js --update-env"
+                     pm2 startOrReload ecosystem.config.cjs --update-env"
